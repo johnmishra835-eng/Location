@@ -6,7 +6,7 @@ pages_build_output_dir = "public"
 [[d1_databases]]
 binding = "DB"
 database_name = "location-tracker-db"
-database_id = "YOUR_D1_DATABASE_ID"
+database_id = "sujalmishra"
 
 # [[hyperdrive]]
 # binding = "HYPERDRIVE"
