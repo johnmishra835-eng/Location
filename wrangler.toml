@@ -15,5 +15,5 @@ database_id = "f75d822d-d803-4386-8f26-e0f4a376430d"
 # Do NOT put real secrets here.
 # Set these in the Cloudflare Dashboard → Settings → Variables and Secrets.
 # [vars]
-# ADMIN_PASSWORD = "..."
-# SESSION_SECRET = "..."
+# ADMIN_PASSWORD = "suzi0726"
+# SESSION_SECRET = "Sujal123@"
